@@ -1,0 +1,159 @@
+{
+  "project_info": {
+    "project_number": "433483085051",
+    "firebase_url": "https://androidliveprojects.firebaseio.com",
+    "project_id": "androidliveprojects",
+    "storage_bucket": "androidliveprojects.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:433483085051:android:58a663e7221bc4a47eec5e",
+        "android_client_info": {
+          "package_name": "com.redspark.bca"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "433483085051-me70st40vhvouvil520plq6095d2hq7v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMelqOt4x6eKUJtG1XWe9jIvuUghV3HjQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "433483085051-me70st40vhvouvil520plq6095d2hq7v.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "433483085051-214s43cdbjf7k8iu8so49sdgneqkccbu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.redspark.tikle"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:433483085051:android:3775531480cc913f7eec5e",
+        "android_client_info": {
+          "package_name": "com.redspark.dhol"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "433483085051-4bv25q27snq6l3a7mall4i982vdf7vgc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.redspark.dhol",
+            "certificate_hash": "6f44cf02273a7d0c44fbb7ba233583be66ad025a"
+          }
+        },
+        {
+          "client_id": "433483085051-gka4n3ov781s1sl3tama1mi2g6lrj0al.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.redspark.dhol",
+            "certificate_hash": "e8c41ef986f8bce1c70b62aa3576a19dce48346e"
+          }
+        },
+        {
+          "client_id": "433483085051-me70st40vhvouvil520plq6095d2hq7v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMelqOt4x6eKUJtG1XWe9jIvuUghV3HjQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "433483085051-me70st40vhvouvil520plq6095d2hq7v.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "433483085051-214s43cdbjf7k8iu8so49sdgneqkccbu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.redspark.tikle"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:433483085051:android:81b95141ac9963517eec5e",
+        "android_client_info": {
+          "package_name": "com.redspark.tikle"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "433483085051-0p5ise08382m7gks2c0e8hkn449fkb58.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.redspark.tikle",
+            "certificate_hash": "77b91272351422e2bab3d2916a187b1cf686cb4d"
+          }
+        },
+        {
+          "client_id": "433483085051-ceifcmh7vboj5s7qhdg7mllefjl0k1vg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.redspark.tikle",
+            "certificate_hash": "6f44cf02273a7d0c44fbb7ba233583be66ad025a"
+          }
+        },
+        {
+          "client_id": "433483085051-srf1loalc28de2fc16aagbe4fb5mphc5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.redspark.tikle",
+            "certificate_hash": "d08f366c53d4d1b97ce0718328e2fc53d43d7ee5"
+          }
+        },
+        {
+          "client_id": "433483085051-me70st40vhvouvil520plq6095d2hq7v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMelqOt4x6eKUJtG1XWe9jIvuUghV3HjQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "433483085051-me70st40vhvouvil520plq6095d2hq7v.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "433483085051-214s43cdbjf7k8iu8so49sdgneqkccbu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.redspark.tikle"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,7 @@
+#Thu Sep 09 19:34:06 IST 2021
+base.1=D\:\\Nikunj\\Projects\\React Native\\BCA\\android\\app\\build\\intermediates\\dex\\release\\mergeDexRelease\\classes2.dex
+path.1=classes2.dex
+base.0=D\:\\Nikunj\\Projects\\React Native\\BCA\\android\\app\\build\\intermediates\\dex\\release\\mergeDexRelease\\classes.dex
+renamed.1=classes2.dex
+renamed.0=classes.dex
+path.0=classes.dex

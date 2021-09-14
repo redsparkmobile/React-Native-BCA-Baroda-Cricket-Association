@@ -1,0 +1,9 @@
+com/redspark/bca/MainApplication.java
+ com.redspark.bca.MainApplication
+ com.redspark.bca.MainApplication$1
+com/redspark/bca/MainActivity.java
+ com.redspark.bca.MainActivity
+com/facebook/react/PackageList.java
+ com.facebook.react.PackageList
+com/redspark/bca/BuildConfig.java
+ com.redspark.bca.BuildConfig

@@ -1,0 +1,399 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.redspark.bca"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+8-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="29" />
+9-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:5:5-67
+11-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.VIBRATE" />
+12-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:6:5-66
+12-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:6:22-63
+13    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+13-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:7:5-80
+13-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:7:22-78
+14    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+14-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:22:5-79
+14-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:22:22-76
+15    <uses-permission android:name="android.permission.WAKE_LOCK" /> <!-- Required by older versions of Google Play services to create IID tokens -->
+15-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:23:5-68
+15-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:23:22-65
+16    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" /> <!-- for android -->
+16-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:25:5-82
+16-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:25:22-79
+17    <!-- <uses-permission android:name="com.android.launcher.permission.READ_SETTINGS"/> -->
+18    <!-- <uses-permission android:name="com.android.launcher.permission.WRITE_SETTINGS"/> -->
+19    <!-- <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT" /> -->
+20    <!-- <uses-permission android:name="com.android.launcher.permission.UNINSTALL_SHORTCUT" /> -->
+21    <!-- for Samsung -->
+22    <uses-permission android:name="com.sec.android.provider.badge.permission.READ" />
+22-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:19:5-86
+22-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:19:22-83
+23    <uses-permission android:name="com.sec.android.provider.badge.permission.WRITE" /> <!-- for htc -->
+23-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:20:5-87
+23-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:20:22-84
+24    <uses-permission android:name="com.htc.launcher.permission.READ_SETTINGS" />
+24-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:23:5-81
+24-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:23:22-78
+25    <uses-permission android:name="com.htc.launcher.permission.UPDATE_SHORTCUT" /> <!-- for sony -->
+25-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:24:5-83
+25-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:24:22-80
+26    <uses-permission android:name="com.sonyericsson.home.permission.BROADCAST_BADGE" />
+26-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:27:5-88
+26-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:27:22-85
+27    <uses-permission android:name="com.sonymobile.home.permission.PROVIDER_INSERT_BADGE" /> <!-- for apex -->
+27-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:28:5-92
+27-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:28:22-89
+28    <uses-permission android:name="com.anddoes.launcher.permission.UPDATE_COUNT" /> <!-- for solid -->
+28-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:31:5-84
+28-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:31:22-81
+29    <uses-permission android:name="com.majeur.launcher.permission.UPDATE_BADGE" /> <!-- for huawei -->
+29-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:34:5-83
+29-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:34:22-80
+30    <uses-permission android:name="com.huawei.android.launcher.permission.CHANGE_BADGE" />
+30-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:37:5-91
+30-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:37:22-88
+31    <uses-permission android:name="com.huawei.android.launcher.permission.READ_SETTINGS" />
+31-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:38:5-92
+31-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:38:22-89
+32    <uses-permission android:name="com.huawei.android.launcher.permission.WRITE_SETTINGS" /> <!-- for ZUK -->
+32-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:39:5-93
+32-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:39:22-90
+33    <uses-permission android:name="android.permission.READ_APP_BADGE" /> <!-- for OPPO -->
+33-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:42:5-73
+33-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:42:22-70
+34    <uses-permission android:name="com.oppo.launcher.permission.READ_SETTINGS" />
+34-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:45:5-82
+34-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:45:22-79
+35    <uses-permission android:name="com.oppo.launcher.permission.WRITE_SETTINGS" /> <!-- for EvMe -->
+35-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:46:5-83
+35-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:46:22-80
+36    <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_READ" />
+36-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:49:5-88
+36-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:49:22-85
+37    <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_WRITE" />
+37-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:50:5-89
+37-->[me.leolin:ShortcutBadger:1.1.22] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\d3657ceb8a22086ddca45ade2500415a\jetified-ShortcutBadger-1.1.22\AndroidManifest.xml:50:22-86
+38    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+38-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:26:5-110
+38-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:26:22-107
+39
+40    <application
+40-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:9:5-54:19
+41        android:name="com.redspark.bca.MainApplication"
+41-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:10:7-38
+42        android:allowBackup="false"
+42-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:14:7-34
+43        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+43-->[androidx.core:core:1.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\b20ae0af2ef1af3f3a13349b57e624e0\core-1.1.0\AndroidManifest.xml:24:18-86
+44        android:extractNativeLibs="false"
+45        android:icon="@mipmap/ic_launcher"
+45-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:12:7-41
+46        android:label="@string/app_name"
+46-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:11:7-39
+47        android:roundIcon="@mipmap/ic_launcher_round"
+47-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:13:7-52
+48        android:screenOrientation="portrait"
+48-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:15:7-43
+49        android:theme="@style/AppTheme"
+49-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:17:7-38
+50        android:usesCleartextTraffic="true" >
+50-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:16:7-42
+51        <activity
+51-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:18:7-28:18
+52            android:name="com.redspark.bca.MainActivity"
+52-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:19:9-37
+53            android:configChanges="keyboard|keyboardHidden|orientation|screenSize|uiMode"
+53-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:21:9-86
+54            android:label="@string/app_name"
+54-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:20:9-41
+55            android:launchMode="singleTask"
+55-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:22:9-40
+56            android:windowSoftInputMode="adjustResize" >
+56-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:23:9-51
+57            <intent-filter>
+57-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:24:9-27:25
+58                <action android:name="android.intent.action.MAIN" />
+58-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:25:13-65
+58-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:25:21-62
+59
+60                <category android:name="android.intent.category.LAUNCHER" />
+60-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:26:13-73
+60-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:26:23-70
+61            </intent-filter>
+62        </activity>
+63
+64        <!-- Change the value to true to enable pop-up for in foreground on receiving remote notifications (for prevent duplicating while showing local notifications set this to false) -->
+65        <meta-data
+65-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:31:9-32:35
+66            android:name="com.dieam.reactnativepushnotification.notification_foreground"
+66-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:31:21-97
+67            android:value="true" />
+67-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:32:13-33
+68        <!-- Change the resource name to your App's accent color - or any other color you want -->
+69        <meta-data
+69-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:34:9-35:46
+70            android:name="com.dieam.reactnativepushnotification.notification_color"
+70-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:34:21-92
+71            android:resource="@color/white" /> <!-- or @android:color/{name} to use a standard color -->
+71-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:35:13-44
+72
+73        <receiver android:name="com.dieam.reactnativepushnotification.modules.RNPushNotificationActions" />
+73-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:37:9-108
+73-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:37:19-105
+74        <receiver android:name="com.dieam.reactnativepushnotification.modules.RNPushNotificationPublisher" />
+74-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:38:9-110
+74-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:38:19-107
+75        <receiver android:name="com.dieam.reactnativepushnotification.modules.RNPushNotificationBootEventReceiver" >
+75-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:39:9-45:20
+75-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:39:19-115
+76            <intent-filter>
+76-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:40:13-44:29
+77                <action android:name="android.intent.action.BOOT_COMPLETED" />
+77-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:41:17-79
+77-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:41:25-76
+78                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+78-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:42:17-82
+78-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:42:25-79
+79                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
+79-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:43:17-81
+79-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:43:25-79
+80            </intent-filter>
+81        </receiver>
+82
+83        <service
+83-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:47:9-53:19
+84            android:name="com.dieam.reactnativepushnotification.modules.RNPushNotificationListenerService"
+84-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:48:13-107
+85            android:exported="false" >
+85-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:49:13-37
+86            <intent-filter>
+86-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:50:13-52:29
+87                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+87-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:51:17-78
+87-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:51:25-75
+88            </intent-filter>
+89        </service>
+90
+91        <provider
+91-->[:react-native-webview] D:\Nikunj\Projects\React Native\BCA\node_modules\react-native-webview\android\build\intermediates\library_manifest\release\AndroidManifest.xml:12:9-20:20
+92            android:name="com.reactnativecommunity.webview.RNCWebViewFileProvider"
+92-->[:react-native-webview] D:\Nikunj\Projects\React Native\BCA\node_modules\react-native-webview\android\build\intermediates\library_manifest\release\AndroidManifest.xml:13:13-83
+93            android:authorities="com.redspark.bca.fileprovider"
+93-->[:react-native-webview] D:\Nikunj\Projects\React Native\BCA\node_modules\react-native-webview\android\build\intermediates\library_manifest\release\AndroidManifest.xml:14:13-64
+94            android:exported="false"
+94-->[:react-native-webview] D:\Nikunj\Projects\React Native\BCA\node_modules\react-native-webview\android\build\intermediates\library_manifest\release\AndroidManifest.xml:15:13-37
+95            android:grantUriPermissions="true" >
+95-->[:react-native-webview] D:\Nikunj\Projects\React Native\BCA\node_modules\react-native-webview\android\build\intermediates\library_manifest\release\AndroidManifest.xml:16:13-47
+96            <meta-data
+96-->[:react-native-webview] D:\Nikunj\Projects\React Native\BCA\node_modules\react-native-webview\android\build\intermediates\library_manifest\release\AndroidManifest.xml:17:13-19:63
+97                android:name="android.support.FILE_PROVIDER_PATHS"
+97-->[:react-native-webview] D:\Nikunj\Projects\React Native\BCA\node_modules\react-native-webview\android\build\intermediates\library_manifest\release\AndroidManifest.xml:18:17-67
+98                android:resource="@xml/file_provider_paths" />
+98-->[:react-native-webview] D:\Nikunj\Projects\React Native\BCA\node_modules\react-native-webview\android\build\intermediates\library_manifest\release\AndroidManifest.xml:19:17-60
+99        </provider>
+100
+101        <receiver
+101-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:28:9-35:20
+102            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+102-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:29:13-78
+103            android:exported="true"
+103-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:30:13-36
+104            android:permission="com.google.android.c2dm.permission.SEND" >
+104-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:31:13-73
+105            <intent-filter>
+105-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:32:13-34:29
+106                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+106-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:33:17-81
+106-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:33:25-78
+107            </intent-filter>
+108        </receiver>
+109        <!--
+110             FirebaseMessagingService performs security checks at runtime,
+111             but set to not exported to explicitly avoid allowing another app to call it.
+112        -->
+113        <service
+113-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:41:9-48:19
+114            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+114-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:42:13-82
+115            android:directBootAware="true"
+115-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:43:13-43
+116            android:exported="false" >
+116-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:44:13-37
+117            <intent-filter android:priority="-500" >
+117-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:50:13-52:29
+118                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+118-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:51:17-78
+118-->D:\Nikunj\Projects\React Native\BCA\android\app\src\main\AndroidManifest.xml:51:25-75
+119            </intent-filter>
+120        </service>
+121        <service
+121-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:49:9-55:19
+122            android:name="com.google.firebase.components.ComponentDiscoveryService"
+122-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:50:13-84
+123            android:directBootAware="true"
+123-->[com.google.firebase:firebase-common:19.5.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\7ca1ecc5fc5ad743dc73f8b625b32657\jetified-firebase-common-19.5.0\AndroidManifest.xml:35:13-43
+124            android:exported="false" >
+124-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:51:13-37
+125            <meta-data
+125-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:52:13-54:85
+126                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+126-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:53:17-119
+127                android:value="com.google.firebase.components.ComponentRegistrar" />
+127-->[com.google.firebase:firebase-messaging:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\9ff62c3916238feabcd14c0ad485b8f2\jetified-firebase-messaging-21.1.0\AndroidManifest.xml:54:17-82
+128            <meta-data
+128-->[com.google.firebase:firebase-datatransport:17.0.10] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\ce67a1ef11f176b465b582904959fed0\jetified-firebase-datatransport-17.0.10\AndroidManifest.xml:28:13-30:85
+129                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+129-->[com.google.firebase:firebase-datatransport:17.0.10] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\ce67a1ef11f176b465b582904959fed0\jetified-firebase-datatransport-17.0.10\AndroidManifest.xml:29:17-115
+130                android:value="com.google.firebase.components.ComponentRegistrar" />
+130-->[com.google.firebase:firebase-datatransport:17.0.10] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\ce67a1ef11f176b465b582904959fed0\jetified-firebase-datatransport-17.0.10\AndroidManifest.xml:30:17-82
+131            <meta-data
+131-->[com.google.android.gms:play-services-measurement-api:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\77103673282b11adfa3531b8cf482d05\jetified-play-services-measurement-api-17.3.0\AndroidManifest.xml:30:13-32:85
+132                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+132-->[com.google.android.gms:play-services-measurement-api:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\77103673282b11adfa3531b8cf482d05\jetified-play-services-measurement-api-17.3.0\AndroidManifest.xml:31:17-139
+133                android:value="com.google.firebase.components.ComponentRegistrar" />
+133-->[com.google.android.gms:play-services-measurement-api:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\77103673282b11adfa3531b8cf482d05\jetified-play-services-measurement-api-17.3.0\AndroidManifest.xml:32:17-82
+134            <meta-data
+134-->[com.google.firebase:firebase-iid:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\156793912a70bf1565b8f729d2875170\jetified-firebase-iid-21.1.0\AndroidManifest.xml:32:13-34:85
+135                android:name="com.google.firebase.components:com.google.firebase.iid.Registrar"
+135-->[com.google.firebase:firebase-iid:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\156793912a70bf1565b8f729d2875170\jetified-firebase-iid-21.1.0\AndroidManifest.xml:33:17-96
+136                android:value="com.google.firebase.components.ComponentRegistrar" />
+136-->[com.google.firebase:firebase-iid:21.1.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\156793912a70bf1565b8f729d2875170\jetified-firebase-iid-21.1.0\AndroidManifest.xml:34:17-82
+137            <meta-data
+137-->[com.google.firebase:firebase-installations:16.3.5] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\371b50bd6844a69fe4afaa71eba29cce\jetified-firebase-installations-16.3.5\AndroidManifest.xml:18:13-20:85
+138                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+138-->[com.google.firebase:firebase-installations:16.3.5] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\371b50bd6844a69fe4afaa71eba29cce\jetified-firebase-installations-16.3.5\AndroidManifest.xml:19:17-127
+139                android:value="com.google.firebase.components.ComponentRegistrar" />
+139-->[com.google.firebase:firebase-installations:16.3.5] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\371b50bd6844a69fe4afaa71eba29cce\jetified-firebase-installations-16.3.5\AndroidManifest.xml:20:17-82
+140            <!--
+141                This registrar is not defined in the dynamic-module-support sdk itself to allow non-firebase
+142                clients to use it as well, by defining this registrar in their own core/common library.
+143            -->
+144            <meta-data
+144-->[com.google.firebase:firebase-common:19.5.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\7ca1ecc5fc5ad743dc73f8b625b32657\jetified-firebase-common-19.5.0\AndroidManifest.xml:43:13-45:85
+145                android:name="com.google.firebase.components:com.google.firebase.dynamicloading.DynamicLoadingRegistrar"
+145-->[com.google.firebase:firebase-common:19.5.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\7ca1ecc5fc5ad743dc73f8b625b32657\jetified-firebase-common-19.5.0\AndroidManifest.xml:44:17-121
+146                android:value="com.google.firebase.components.ComponentRegistrar" />
+146-->[com.google.firebase:firebase-common:19.5.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\7ca1ecc5fc5ad743dc73f8b625b32657\jetified-firebase-common-19.5.0\AndroidManifest.xml:45:17-82
+147        </service>
+148        <service
+148-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\ba2cafc36b9293b2a2f32008ee32381e\jetified-transport-backend-cct-2.3.3\AndroidManifest.xml:29:9-35:19
+149            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+149-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\ba2cafc36b9293b2a2f32008ee32381e\jetified-transport-backend-cct-2.3.3\AndroidManifest.xml:30:13-103
+150            android:exported="false" >
+150-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\ba2cafc36b9293b2a2f32008ee32381e\jetified-transport-backend-cct-2.3.3\AndroidManifest.xml:31:13-37
+151            <meta-data
+151-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\ba2cafc36b9293b2a2f32008ee32381e\jetified-transport-backend-cct-2.3.3\AndroidManifest.xml:32:13-34:39
+152                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+152-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\ba2cafc36b9293b2a2f32008ee32381e\jetified-transport-backend-cct-2.3.3\AndroidManifest.xml:33:17-94
+153                android:value="cct" />
+153-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\ba2cafc36b9293b2a2f32008ee32381e\jetified-transport-backend-cct-2.3.3\AndroidManifest.xml:34:17-36
+154        </service>
+155        <service
+155-->[com.google.android.datatransport:transport-runtime:2.2.5] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\feefebdc8ec63745a6f8977e8fabdcbb\jetified-transport-runtime-2.2.5\AndroidManifest.xml:26:9-30:19
+156            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+156-->[com.google.android.datatransport:transport-runtime:2.2.5] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\feefebdc8ec63745a6f8977e8fabdcbb\jetified-transport-runtime-2.2.5\AndroidManifest.xml:27:13-117
+157            android:exported="false"
+157-->[com.google.android.datatransport:transport-runtime:2.2.5] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\feefebdc8ec63745a6f8977e8fabdcbb\jetified-transport-runtime-2.2.5\AndroidManifest.xml:28:13-37
+158            android:permission="android.permission.BIND_JOB_SERVICE" >
+158-->[com.google.android.datatransport:transport-runtime:2.2.5] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\feefebdc8ec63745a6f8977e8fabdcbb\jetified-transport-runtime-2.2.5\AndroidManifest.xml:29:13-69
+159        </service>
+160
+161        <receiver
+161-->[com.google.android.datatransport:transport-runtime:2.2.5] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\feefebdc8ec63745a6f8977e8fabdcbb\jetified-transport-runtime-2.2.5\AndroidManifest.xml:32:9-34:40
+162            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+162-->[com.google.android.datatransport:transport-runtime:2.2.5] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\feefebdc8ec63745a6f8977e8fabdcbb\jetified-transport-runtime-2.2.5\AndroidManifest.xml:33:13-132
+163            android:exported="false" />
+163-->[com.google.android.datatransport:transport-runtime:2.2.5] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\feefebdc8ec63745a6f8977e8fabdcbb\jetified-transport-runtime-2.2.5\AndroidManifest.xml:34:13-37
+164
+165        <meta-data
+165-->[com.github.bumptech.glide:okhttp3-integration:4.11.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\117371cbaa60254c4f9b5cc6f71d5780\jetified-okhttp3-integration-4.11.0\AndroidManifest.xml:11:9-13:43
+166            android:name="com.bumptech.glide.integration.okhttp3.OkHttpGlideModule"
+166-->[com.github.bumptech.glide:okhttp3-integration:4.11.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\117371cbaa60254c4f9b5cc6f71d5780\jetified-okhttp3-integration-4.11.0\AndroidManifest.xml:12:13-84
+167            android:value="GlideModule" />
+167-->[com.github.bumptech.glide:okhttp3-integration:4.11.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\117371cbaa60254c4f9b5cc6f71d5780\jetified-okhttp3-integration-4.11.0\AndroidManifest.xml:13:13-40
+168
+169        <receiver
+169-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:29:9-33:20
+170            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+170-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:30:13-85
+171            android:enabled="true"
+171-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:31:13-35
+172            android:exported="false" >
+172-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:32:13-37
+173        </receiver>
+174        <receiver
+174-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:34:9-42:20
+175            android:name="com.google.android.gms.measurement.AppMeasurementInstallReferrerReceiver"
+175-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:35:13-100
+176            android:enabled="true"
+176-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:36:13-35
+177            android:exported="true"
+177-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:37:13-36
+178            android:permission="android.permission.INSTALL_PACKAGES" >
+178-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:38:13-69
+179            <intent-filter>
+179-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:39:13-41:29
+180                <action android:name="com.android.vending.INSTALL_REFERRER" />
+180-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:40:17-79
+180-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:40:25-76
+181            </intent-filter>
+182        </receiver>
+183
+184        <service
+184-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:44:9-47:40
+185            android:name="com.google.android.gms.measurement.AppMeasurementService"
+185-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:45:13-84
+186            android:enabled="true"
+186-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:46:13-35
+187            android:exported="false" />
+187-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:47:13-37
+188        <service
+188-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:48:9-52:72
+189            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+189-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:49:13-87
+190            android:enabled="true"
+190-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:50:13-35
+191            android:exported="false"
+191-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:51:13-37
+192            android:permission="android.permission.BIND_JOB_SERVICE" />
+192-->[com.google.android.gms:play-services-measurement:17.3.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\750d4c9bdfbfd666421e4c2b98790765\jetified-play-services-measurement-17.3.0\AndroidManifest.xml:52:13-69
+193
+194        <provider
+194-->[com.google.firebase:firebase-common:19.5.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\7ca1ecc5fc5ad743dc73f8b625b32657\jetified-firebase-common-19.5.0\AndroidManifest.xml:26:9-31:39
+195            android:name="com.google.firebase.provider.FirebaseInitProvider"
+195-->[com.google.firebase:firebase-common:19.5.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\7ca1ecc5fc5ad743dc73f8b625b32657\jetified-firebase-common-19.5.0\AndroidManifest.xml:27:13-77
+196            android:authorities="com.redspark.bca.firebaseinitprovider"
+196-->[com.google.firebase:firebase-common:19.5.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\7ca1ecc5fc5ad743dc73f8b625b32657\jetified-firebase-common-19.5.0\AndroidManifest.xml:28:13-72
+197            android:directBootAware="true"
+197-->[com.google.firebase:firebase-common:19.5.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\7ca1ecc5fc5ad743dc73f8b625b32657\jetified-firebase-common-19.5.0\AndroidManifest.xml:29:13-43
+198            android:exported="false"
+198-->[com.google.firebase:firebase-common:19.5.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\7ca1ecc5fc5ad743dc73f8b625b32657\jetified-firebase-common-19.5.0\AndroidManifest.xml:30:13-37
+199            android:initOrder="100" />
+199-->[com.google.firebase:firebase-common:19.5.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\7ca1ecc5fc5ad743dc73f8b625b32657\jetified-firebase-common-19.5.0\AndroidManifest.xml:31:13-36
+200
+201        <activity
+201-->[com.google.android.gms:play-services-base:17.0.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\f5231ecfd0b1f1c51744e51bec9d7f27\jetified-play-services-base-17.0.0\AndroidManifest.xml:23:9-26:75
+202            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+202-->[com.google.android.gms:play-services-base:17.0.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\f5231ecfd0b1f1c51744e51bec9d7f27\jetified-play-services-base-17.0.0\AndroidManifest.xml:24:13-79
+203            android:exported="false"
+203-->[com.google.android.gms:play-services-base:17.0.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\f5231ecfd0b1f1c51744e51bec9d7f27\jetified-play-services-base-17.0.0\AndroidManifest.xml:25:13-37
+204            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+204-->[com.google.android.gms:play-services-base:17.0.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\f5231ecfd0b1f1c51744e51bec9d7f27\jetified-play-services-base-17.0.0\AndroidManifest.xml:26:13-72
+205
+206        <meta-data
+206-->[com.google.android.gms:play-services-basement:17.0.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\267eae8284745d1f3e6a227ac513f2e9\jetified-play-services-basement-17.0.0\AndroidManifest.xml:23:9-25:69
+207            android:name="com.google.android.gms.version"
+207-->[com.google.android.gms:play-services-basement:17.0.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\267eae8284745d1f3e6a227ac513f2e9\jetified-play-services-basement-17.0.0\AndroidManifest.xml:24:13-58
+208            android:value="@integer/google_play_services_version" />
+208-->[com.google.android.gms:play-services-basement:17.0.0] C:\Users\Redspark\.gradle\caches\transforms-2\files-2.1\267eae8284745d1f3e6a227ac513f2e9\jetified-play-services-basement-17.0.0\AndroidManifest.xml:25:13-66
+209    </application>
+210
+211</manifest>
